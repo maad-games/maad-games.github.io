@@ -14,8 +14,8 @@ Masz pytanie, błąd do zgłoszenia albo pomysł? Napisz na [mariusz.adamowicz.g
 **Najczęstsze pytania**
 
 - **Jak zmienić zgodę na reklamy?** W grze: Ustawienia › „Prywatność reklam” › „Opcje prywatności”. Zgodę na śledzenie zmienisz w ustawieniach systemu (Prywatność i bezpieczeństwo, Śledzenie).
-- **Jak włączyć rankingi?** Zaloguj się do Game Center w ustawieniach systemu. Bez logowania gra działa w pełni, a wyniki zostają na urządzeniu.
-- **Co daje napiwek?** Niczego nie odblokowuje; to podziękowanie dla autora. Reklamę za nagrodę można też obejrzeć, żeby odblokować najbliższą zablokowaną konfigurację.
+- **Jak włączyć rankingi?** Dotknij „Ranking” na ścieżce i zaloguj się albo zaloguj się do Game Center w ustawieniach systemu. Bez logowania gra działa w pełni, a wyniki zostają na urządzeniu.
+- **Co daje napiwek?** Niczego nie odblokowuje; to podziękowanie dla autora. Reklamy za nagrodę można też oglądać, żeby odblokować najbliższą zablokowaną konfigurację albo motyw „Świąteczny”.
 - **Gdzie są moje wyniki?** Na urządzeniu. Odinstalowanie gry je usuwa.
 
 Polityka prywatności: [po polsku](https://maad-games.github.io/ploomp-rush/pl/privacy/) · [in English](https://maad-games.github.io/ploomp-rush/en/privacy/)
@@ -27,8 +27,8 @@ Have a question, a bug to report, or an idea? Write to [mariusz.adamowicz.games@
 **Frequently asked questions**
 
 - **How do I change my ad consent?** In the game: Settings › "Ad privacy" › "Privacy options". Change tracking permission in system settings (Privacy & Security, Tracking).
-- **How do I turn on leaderboards?** Sign in to Game Center in system settings. Without signing in the game works fully, and your results stay on the device.
-- **What does a tip give me?** It unlocks nothing; it is a thank-you to the author. You can also watch a rewarded ad to unlock the nearest locked configuration.
+- **How do I turn on leaderboards?** Tap "Ranking" on the path and sign in, or sign in to Game Center in system settings. Without signing in the game works fully, and your results stay on the device.
+- **What does a tip give me?** It unlocks nothing; it is a thank-you to the author. You can also watch rewarded ads to unlock the nearest locked configuration or the "Christmas" theme.
 - **Where are my results?** On your device. Uninstalling the game removes them.
 
 Privacy policy: [in English](https://maad-games.github.io/ploomp-rush/en/privacy/) · [po polsku](https://maad-games.github.io/ploomp-rush/pl/privacy/)

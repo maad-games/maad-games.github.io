@@ -16,14 +16,14 @@ Ploomp Rush (the "game") is published by maad-games (the "author"). This policy 
 - Your results, progress, settings, and saved game stay on your device. The author runs no game server, there are no player accounts, and the author does not collect this data.
 - The game shows rewarded ads (only when you start them) from the Google AdMob ad network. That network processes device and ad data, described below.
 - Before the game shows its first ad, it asks for consent: in the European Economic Area and the United Kingdom with a GDPR-compliant consent dialog, and on every device with the system tracking permission prompt. At every launch the game also checks with Google whether the consent dialog is needed (details in section 3).
-- Leaderboards use Apple Game Center, and tips use Apple in-app purchases.
+- Leaderboards use Apple Game Center, and the tip uses an Apple in-app purchase.
 - The game has no analytics or crash reporting of its own.
 
 ## 1. Data that stays on your device
 
 The game stores files in the app's storage on your device (the Application Support folder, which other apps cannot access) containing:
 
-- progress: the best times and medals of each configuration, and which configurations were unlocked by a medal or a rewarded ad;
+- progress: the best times and medals of each configuration, which configurations and themes were unlocked by a medal or rewarded ads, and how many ads you have watched toward an unlock;
 - settings: the selected theme, the effects and music volume, and whether the tutorial was completed;
 - the saved game of an interrupted round.
 
@@ -31,7 +31,7 @@ If a time could not be sent to Game Center (for example, offline or when not sig
 
 ## 2. Ads: Google AdMob
 
-The game shows rewarded ads from Google AdMob: an ad you watch to the end to unlock the nearest locked configuration, and an ad as a thank-you to the author on the "Support the author" screen. You always start an ad yourself. Version 1.0 has no banners, and ads never appear on the board or during play.
+The game shows rewarded ads from Google AdMob: ads you watch to the end to unlock the nearest locked configuration or a theme, and an ad as a thank-you to the author on the "Support the author" screen. You always start an ad yourself. Version 1.0 has no banners, and ads never appear on the board or during play.
 
 To show ads, the game uses the Google SDK (Google Mobile Ads). Google, not the author, decides what data this SDK collects and is responsible for processing it. In general this is:
 
@@ -55,11 +55,11 @@ More about how Google handles data in apps that use its services: [How Google us
 
 ## 4. Game Center
 
-Configuration time leaderboards run on Apple Game Center. If you are signed in to Game Center, the game sends your time to that configuration's leaderboard after you finish it, and Apple shows it to other players with your Game Center nickname. Apple processes Game Center data under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/); the author keeps no database of scores. Signing in is optional and happens in system settings; without it the game works fully and your results stay on the device.
+Configuration time leaderboards run on Apple Game Center. If you are signed in to Game Center, the game sends your time to that configuration's leaderboard after you finish it, and Apple shows it to other players with your Game Center nickname. Apple processes Game Center data under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/); the author keeps no database of scores. Signing in is optional: you can do it in system settings, or on the system sign-in screen the game may open when you tap "Ranking"; without it the game works fully and your results stay on the device.
 
-## 5. Purchases: tips
+## 5. Purchases: the tip
 
-The "Support the author" screen offers tips in three amounts as in-app purchases. The App Store and Apple handle payment under their own rules; the game does not see your payment details, and the author does not receive buyer data, only aggregated sales reports from Apple. A tip unlocks nothing.
+The "Support the author" screen offers a tip as an in-app purchase. The App Store and Apple handle payment under their own rules; the game does not see your payment details, and the author does not receive buyer data, only aggregated sales reports from Apple. The tip unlocks nothing.
 
 ## 6. What the game does not do
 

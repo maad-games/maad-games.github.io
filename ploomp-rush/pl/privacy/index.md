@@ -16,14 +16,14 @@ Ploomp Rush („gra”) wydaje maad-games („autor”). Ta polityka opisuje, ja
 - Twoje wyniki, postęp, ustawienia i zapisana gra zostają na Twoim urządzeniu. Autor nie prowadzi serwera gry, nie ma kont graczy i nie zbiera tych danych.
 - Gra pokazuje reklamy za nagrodę (tylko wtedy, gdy sam je uruchomisz) z sieci reklamowej Google AdMob. Sieć ta przetwarza dane urządzenia i reklam, o czym piszemy niżej.
 - Zanim gra pokaże pierwszą reklamę, pyta o zgodę: w Europejskim Obszarze Gospodarczym i w Wielkiej Brytanii oknem zgody zgodnym z RODO, a na każdym urządzeniu systemowym pytaniem o zgodę na śledzenie. Przy każdym uruchomieniu gra sprawdza w Google, czy okno zgody jest potrzebne (szczegóły w punkcie 3).
-- Rankingi działają przez Game Center firmy Apple, a napiwki przez zakupy w aplikacji Apple.
+- Rankingi działają przez Game Center firmy Apple, a napiwek przez zakup w aplikacji Apple.
 - Gra nie ma własnej analityki ani raportowania awarii.
 
 ## 1. Dane, które zostają na Twoim urządzeniu
 
 Gra zapisuje w pamięci aplikacji na Twoim urządzeniu (katalog Application Support, który nie jest dostępny dla innych aplikacji) pliki z:
 
-- postępem: najlepszymi czasami i medalami każdej konfiguracji, informacją, które konfiguracje odblokowano medalem albo obejrzaną reklamą;
+- postępem: najlepszymi czasami i medalami każdej konfiguracji, informacją, które konfiguracje i motywy odblokowano medalem albo reklamami, oraz liczbą reklam obejrzanych do odblokowania;
 - ustawieniami: wybranym motywem, głośnością efektów i muzyki oraz informacją o ukończeniu samouczka;
 - zapisem przerwanej gry.
 
@@ -31,7 +31,7 @@ Jeśli czasu nie udało się wysłać do Game Center (np. bez sieci albo bez zal
 
 ## 2. Reklamy: Google AdMob
 
-Gra pokazuje reklamy za nagrodę z sieci Google AdMob: reklamę, którą obejrzysz do końca, żeby odblokować najbliższą zablokowaną konfigurację, oraz reklamę jako podziękowanie dla autora na ekranie „Wesprzyj autora”. Reklamę zawsze uruchamiasz sam. Wersja 1.0 nie ma banerów, a reklamy nie pojawiają się na planszy ani w trakcie gry.
+Gra pokazuje reklamy za nagrodę z sieci Google AdMob: reklamy, które obejrzysz do końca, żeby odblokować najbliższą zablokowaną konfigurację albo motyw, oraz reklamę jako podziękowanie dla autora na ekranie „Wesprzyj autora”. Reklamę zawsze uruchamiasz sam. Wersja 1.0 nie ma banerów, a reklamy nie pojawiają się na planszy ani w trakcie gry.
 
 Do wyświetlenia reklamy gra używa pakietu SDK Google (Google Mobile Ads). Google, a nie autor, decyduje, jakie dane ten pakiet zbiera, i odpowiada za ich przetwarzanie. Ogólnie jest to:
 
@@ -55,11 +55,11 @@ Więcej o tym, jak Google przetwarza dane w aplikacjach, które używają jego u
 
 ## 4. Game Center
 
-Rankingi czasów konfiguracji działają w Game Center firmy Apple. Jeśli jesteś zalogowany w Game Center, po ukończeniu konfiguracji gra wysyła czas do rankingu tej konfiguracji, a Apple pokazuje go razem z Twoim pseudonimem Game Center innym graczom. Game Center przetwarza Apple, według [Polityki prywatności Apple](https://www.apple.com/legal/privacy/), a autor nie prowadzi własnej bazy wyników. Logowanie jest dobrowolne i odbywa się w ustawieniach systemu; bez niego gra działa w pełni, a wyniki zostają tylko na urządzeniu.
+Rankingi czasów konfiguracji działają w Game Center firmy Apple. Jeśli jesteś zalogowany w Game Center, po ukończeniu konfiguracji gra wysyła czas do rankingu tej konfiguracji, a Apple pokazuje go razem z Twoim pseudonimem Game Center innym graczom. Game Center przetwarza Apple, według [Polityki prywatności Apple](https://www.apple.com/legal/privacy/), a autor nie prowadzi własnej bazy wyników. Logowanie jest dobrowolne: zrobisz to w ustawieniach systemu albo na systemowym ekranie logowania, który gra może otworzyć po dotknięciu „Ranking”; bez niego gra działa w pełni, a wyniki zostają tylko na urządzeniu.
 
-## 5. Zakupy: napiwki
+## 5. Zakupy: napiwek
 
-Ekran „Wesprzyj autora” oferuje napiwki w trzech kwotach jako zakupy w aplikacji. Płatność obsługuje App Store i Apple (według własnych zasad); gra nie widzi Twoich danych płatniczych, a autor nie dostaje danych kupującego, tylko zbiorcze raporty sprzedaży od Apple. Napiwek niczego nie odblokowuje.
+Ekran „Wesprzyj autora” oferuje napiwek jako zakup w aplikacji. Płatność obsługuje App Store i Apple (według własnych zasad); gra nie widzi Twoich danych płatniczych, a autor nie dostaje danych kupującego, tylko zbiorcze raporty sprzedaży od Apple. Napiwek niczego nie odblokowuje.
 
 ## 6. Czego gra nie robi
 
