@@ -13,7 +13,7 @@ lang: pl
 
 **W każdej mojej grze reklamy nigdy nie przerywają zabawy i nigdy nie musisz ich oglądać, żeby przejść dalej.**
 
-Reklamę wideo włączasz tylko Ty: po dodatek, szybsze odblokowanie albo by wesprzeć autora.
+Reklamę wideo włączasz tylko Ty: po dodatek albo szybsze odblokowanie.
 
 ### Gry
 
@@ -27,7 +27,7 @@ Kolejne gry w przygotowaniu.
 
 **In every game I make, ads never interrupt your play, and you never have to watch one to move on.**
 
-Only you start a video ad: for an extra, a quicker unlock, or to support the author.
+Only you start a video ad: for an extra or a quicker unlock.
 
 ### Games
 

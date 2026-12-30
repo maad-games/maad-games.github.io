@@ -7,7 +7,7 @@ lang: pl
 
 English version: [Privacy policy](https://maad-games.github.io/ploomp-rush/en/privacy/) · [Wsparcie / Support](https://maad-games.github.io/ploomp-rush/support/)
 
-Ostatnia aktualizacja: 27 grudnia 2026 (dotyczy wersji 1.0 gry).
+Ostatnia aktualizacja: 30 grudnia 2026 (dotyczy wersji 1.0 gry).
 
 Ploomp Rush („gra”) wydaje maad-games („autor”). Ta polityka opisuje, jakie dane przetwarza gra i kto je przetwarza. Pytania i prośby wyślij na adres [mariusz.adamowicz.games@gmail.com](mailto:mariusz.adamowicz.games@gmail.com).
 
@@ -31,7 +31,7 @@ Jeśli czasu nie udało się wysłać do Game Center (np. bez sieci albo bez zal
 
 ## 2. Reklamy: Google AdMob
 
-Gra pokazuje reklamy za nagrodę z sieci Google AdMob: reklamy, które obejrzysz do końca, żeby odblokować najbliższą zablokowaną konfigurację albo motyw, oraz reklamę jako podziękowanie dla autora na ekranie „Wesprzyj autora”. Reklamę zawsze uruchamiasz sam. Wersja 1.0 nie ma banerów, a reklamy nie pojawiają się na planszy ani w trakcie gry.
+Gra pokazuje reklamy za nagrodę z sieci Google AdMob: reklamy, które obejrzysz do końca, żeby odblokować najbliższą zablokowaną konfigurację albo motyw. Reklamę zawsze uruchamiasz sam. Wersja 1.0 nie ma banerów, a reklamy nie pojawiają się na planszy ani w trakcie gry.
 
 Do wyświetlenia reklamy gra używa pakietu SDK Google (Google Mobile Ads). Google, a nie autor, decyduje, jakie dane ten pakiet zbiera, i odpowiada za ich przetwarzanie. Ogólnie jest to:
 

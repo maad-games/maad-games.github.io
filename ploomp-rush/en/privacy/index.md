@@ -7,7 +7,7 @@ lang: en
 
 Polska wersja: [Polityka prywatności](https://maad-games.github.io/ploomp-rush/pl/privacy/) · [Support / Wsparcie](https://maad-games.github.io/ploomp-rush/support/)
 
-Last updated: December 27, 2026 (applies to version 1.0 of the game).
+Last updated: December 30, 2026 (applies to version 1.0 of the game).
 
 Ploomp Rush (the "game") is published by maad-games (the "author"). This policy describes what data the game handles and who handles it. Send questions and requests to [mariusz.adamowicz.games@gmail.com](mailto:mariusz.adamowicz.games@gmail.com).
 
@@ -31,7 +31,7 @@ If a time could not be sent to Game Center (for example, offline or when not sig
 
 ## 2. Ads: Google AdMob
 
-The game shows rewarded ads from Google AdMob: ads you watch to the end to unlock the nearest locked configuration or a theme, and an ad as a thank-you to the author on the "Support the author" screen. You always start an ad yourself. Version 1.0 has no banners, and ads never appear on the board or during play.
+The game shows rewarded ads from Google AdMob: ads you watch to the end to unlock the nearest locked configuration or a theme. You always start an ad yourself. Version 1.0 has no banners, and ads never appear on the board or during play.
 
 To show ads, the game uses the Google SDK (Google Mobile Ads). Google, not the author, decides what data this SDK collects and is responsible for processing it. In general this is:
 
